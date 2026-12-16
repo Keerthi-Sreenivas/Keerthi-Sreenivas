@@ -1,13 +1,21 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="keerthi sreenivas, specialist solutions architect, agentic ai">
+  <img src="assets/header.svg" width="100%" alt="keerthi sreenivas, founding forward deployed engineer at arker">
 </p>
 
-hi, i'm keerthi. i build ai agents at aws and explain them like stories on [substack](https://qriositybykeerthi.substack.com) and [instagram](https://www.instagram.com/qriositybykeerthi/). my love for data started with movies and storytelling, and it still shows in everything i make.
+hi, i'm keerthi. i'm a founding forward deployed engineer at [arker](https://arker.ai), building arker.ai with customers: applied ai engineering and architecture for their agents. on the side i explain ai like stories on [substack](https://qriositybykeerthi.substack.com) and [instagram](https://www.instagram.com/qriositybykeerthi/). my love for data started with movies and storytelling, and it still shows in everything i make.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
   <img src="assets/divider-light.svg" width="100%" alt="">
 </picture>
+
+### now playing · work
+
+| | where | what i did |
+|:--|:--|:--|
+| `▶` | <img src="assets/logos/arker.svg" height="22" alt="arker"> **[arker](https://arker.ai)** · founding forward deployed engineer · dec 2026 – now | building arker.ai: applied ai engineering and architecture for customers |
+| `◂◂` | <img src="assets/logos/aws.png" height="22" alt="aws"> **aws** · specialist solutions architect, agentic ai · jun 2024 – dec 2026 | advised 80+ enterprise customers on agents with bedrock agentcore and kiro, ran 100+ workshops, spoke at re:invent 2025 |
+| `◂◂` | <img src="assets/logos/barclays.png" height="22" alt="barclays"> **barclays** · cloud & infrastructure engineer · jan 2023 – jun 2024 | observability proofs of concept that cut incident response time by 40% |
 
 ### side a · things i built
 
