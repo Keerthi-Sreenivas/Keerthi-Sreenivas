@@ -4,7 +4,10 @@
 
 hi, i'm keerthi. i build ai agents at aws and explain them like stories on [substack](https://qriositybykeerthi.substack.com) and [instagram](https://www.instagram.com/qriositybykeerthi/). my love for data started with movies and storytelling, and it still shows in everything i make.
 
-<img src="assets/divider.svg" width="100%" alt="">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" width="100%" alt="">
+</picture>
 
 ### side a · things i built
 
@@ -24,7 +27,10 @@ hi, i'm keerthi. i build ai agents at aws and explain them like stories on [subs
 | `07` | [builder center](https://builder.aws.com/community/@keerthisreenivas7?tab=articles) | how-tos for kiro, acp and headless agents |
 | `08` | [re:invent 2026 · DVT406](https://keerthi-sreenivas.github.io) | level 400 workshop on long-running agents |
 
-<img src="assets/divider.svg" width="100%" alt="">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <img src="assets/divider-light.svg" width="100%" alt="">
+</picture>
 
 <p align="center">
   <a href="https://keerthi-sreenivas.github.io">site</a> &nbsp;✦&nbsp;
